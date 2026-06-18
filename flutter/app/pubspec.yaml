@@ -1,13 +1,19 @@
 name: filmes_app
-description: A minimal Flutter app for the assignment.
+description: App de exemplo para Atividade Avaliativa 1 — Flutter Movie App
 publish_to: 'none'
 version: 1.0.0+1
 environment:
   sdk: ">=2.18.0 <4.0.0"
+
 dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.2
+  cached_network_image: ^3.2.3
+  http: ^0.13.6
+  url_launcher: ^6.1.10
+  shared_preferences: ^2.1.15
+  youtube_player_flutter: ^8.1.0
 
 flutter:
   uses-material-design: true
